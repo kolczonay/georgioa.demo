@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Growth Without Burnout | Georgia Socials @georgia.socials</title>
+  <meta name="description" content="I went from 800 followers & ready to quit — to 3.6M monthly views and £15K in brand deals. Using one system. Let me show you how.">
+  <link rel="canonical" href="https://georgiasocials.com/">
+  <meta property="og:title" content="Georgia Socials | Instagram Growth Coach @georgia.socials">
+  <meta property="og:description" content="Fast growth without burnout. The exact system I used to go from 800 to 19K and sign £15K in brand deals in a single week.">
+  <meta property="og:url" content="https://georgiasocials.com/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --cream: #F9F4EF;
+      --petal: #F2E0D5;
+      --rose: #C9908E;
+      --rose-lt: #E4B8B6;
+      --rose-dk: #A66F6D;
+      --dark: #1A1A1A;
+      --text: #3D3330;
+      --muted: #9A8080;
+      --white: #FFFFFF;
+      --fd: 'Cormorant Garamond', Georgia, serif;
+      --fb: 'DM Sans', -apple-system, sans-serif;
+      --max: 1240px;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--fb); background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      padding: 0 52px; height: 74px;
+      display: flex; align-items: center; justify-content: space-between;
+      transition: background .4s, box-shadow .4s;
+    }
+    nav.scrolled { background: rgba(249,244,239,0.97); box-shadow: 0 1px 28px rgba(0,0,0,.07); }
+    .nav-logo { font-family: var(--fd); font-size: 1.6rem; font-weight: 500; color: var(--white); text-decoration: none; letter-spacing: .04em; transition: color .3s; }
+    nav.scrolled .nav-logo { color: var(--dark); }
+    .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
+    .nav-links a { font-size: .76rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.82); text-decoration: none; transition: color .2s; }
+    nav.scrolled .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--rose) !important; }
+    .nav-cta { background: var(--rose); color: var(--white) !important; padding: 11px 24px; border-radius: 50px; font-weight: 600 !important; transition: background .2s, transform .2s !important; }
+    .nav-cta:hover { background: var(--rose-dk) !important; transform: translateY(-1px); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: background .3s; }
+    nav.scrolled .hamburger span { background: var(--dark); }
+    .mobile-menu { display: none; position: fixed; inset: 0; background: var(--cream); z-index: 199; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-family: var(--fd); font-size: 2.2rem; font-weight: 400; color: var(--dark); text-decoration: none; letter-spacing: .03em; }
+    .mobile-menu a:hover { color: var(--rose); }
+    .mobile-close { position: absolute; top: 28px; right: 36px; font-size: 2rem; background: none; border: none; color: var(--dark); cursor: pointer; line-height: 1; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 55% 45%;
+      position: relative;
+    }
+    .hero-left {
+      background: var(--dark);
+      padding: 130px 72px 80px 72px;
+      display: flex; flex-direction: column; justify-content: center;
+      position: relative; z-index: 1;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: .72rem; letter-spacing: .2em; text-transform: uppercase;
+      color: var(--rose-lt); margin-bottom: 28px;
+    }
+    .hero-eyebrow-dot { width: 6px; height: 6px; background: var(--rose); border-radius: 50%; }
+    .hero h1 {
+      font-family: var(--fd); font-size: clamp(3rem, 4.5vw, 5rem);
+      font-weight: 400; line-height: 1.04; color: var(--white); margin-bottom: 28px;
+    }
+    .hero h1 em { font-style: italic; color: var(--rose-lt); }
+    .hero-sub { font-size: 1.05rem; line-height: 1.78; color: rgba(255,255,255,.62); max-width: 460px; margin-bottom: 44px; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 56px; }
+    .btn-primary { display: inline-block; background: var(--rose); color: var(--white); padding: 16px 36px; border-radius: 50px; font-weight: 600; font-size: .9rem; letter-spacing: .04em; text-decoration: none; transition: background .2s, transform .2s; white-space: nowrap; }
+    .btn-primary:hover { background: var(--rose-dk); transform: translateY(-2px); }
+    .btn-ghost { display: inline-block; border: 1.5px solid rgba(255,255,255,.28); color: rgba(255,255,255,.82); padding: 15px 32px; border-radius: 50px; font-size: .9rem; font-weight: 500; text-decoration: none; transition: border-color .2s, background .2s; white-space: nowrap; }
+    .btn-ghost:hover { border-color: var(--rose-lt); background: rgba(201,144,142,.1); }
+    .hero-mini-stats { display: flex; gap: 0; border-top: 1px solid rgba(255,255,255,.1); padding-top: 32px; }
+    .hero-stat { flex: 1; padding-right: 28px; border-right: 1px solid rgba(255,255,255,.1); margin-right: 28px; }
+    .hero-stat:last-child { border-right: none; margin-right: 0; }
+    .hero-stat-num { font-family: var(--fd); font-size: 2.2rem; font-weight: 400; color: var(--white); line-height: 1; }
+    .hero-stat-label { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.42); margin-top: 5px; }
+
+    /* HERO RIGHT */
+    .hero-right { position: relative; overflow: hidden; }
+    .hero-right img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .hero-right::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to right, rgba(26,26,26,.55) 0%, rgba(26,26,26,.1) 50%, transparent 100%);
+    }
+    /* Floating cards */
+    .hero-float {
+      position: absolute; z-index: 10;
+      background: var(--white); border-radius: 16px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.18);
+      padding: 20px 26px;
+    }
+    .hero-float-1 { bottom: 100px; right: 40px; }
+    .hero-float-2 { top: 180px; left: 30px; }
+    .float-num { font-family: var(--fd); font-size: 2.4rem; font-weight: 500; color: var(--rose); line-height: 1; }
+    .float-label { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
+    .float-badge {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .float-badge-icon { width: 44px; height: 44px; background: var(--petal); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+    .float-badge-text { font-size: .88rem; font-weight: 600; color: var(--dark); line-height: 1.3; }
+    .float-badge-sub { font-size: .75rem; color: var(--muted); font-weight: 400; }
+
+    /* ── PROOF BAR ── */
+    .proof-bar { background: var(--rose); overflow: hidden; }
+    .proof-track { display: flex; animation: marquee 30s linear infinite; white-space: nowrap; }
+    .proof-item { display: inline-flex; align-items: center; padding: 16px 52px; font-size: .78rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--white); flex-shrink: 0; }
+    .proof-item::after { content: '✦'; margin-left: 52px; opacity: .55; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ── SOCIAL PROOF STRIP ── */
+    .social-strip { background: var(--cream); padding: 36px 52px; display: flex; align-items: center; justify-content: center; gap: 28px; border-bottom: 1px solid rgba(201,144,142,.15); }
+    .avatar-stack { display: flex; }
+    .avatar-stack img { width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--white); object-fit: cover; margin-left: -12px; }
+    .avatar-stack img:first-child { margin-left: 0; }
+    .social-strip-text { font-size: .9rem; color: var(--muted); }
+    .social-strip-text strong { color: var(--dark); }
+
+    /* ── SECTIONS ── */
+    section { padding: 108px 52px; }
+    .container { max-width: var(--max); margin: 0 auto; }
+    .section-label { font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--rose); margin-bottom: 18px; display: flex; align-items: center; gap: 14px; }
+    .section-label::before { content: ''; display: block; width: 32px; height: 1px; background: var(--rose); }
+    h2 { font-family: var(--fd); font-size: clamp(2.4rem, 4vw, 3.6rem); font-weight: 400; line-height: 1.08; color: var(--dark); }
+    h2 em { font-style: italic; color: var(--rose); }
+    .section-intro { font-size: 1.05rem; line-height: 1.78; color: var(--muted); max-width: 540px; margin-top: 20px; }
+
+    /* ── STORY SECTION ── */
+    .story { background: var(--petal); }
+    .story-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: center; }
+    .story-imgs { position: relative; }
+    .story-img-main { border-radius: 8px; overflow: hidden; aspect-ratio: 3/4; }
+    .story-img-main img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .story-img-inset {
+      position: absolute; bottom: -40px; right: -40px;
+      width: 52%; border-radius: 8px; overflow: hidden; aspect-ratio: 1;
+      border: 5px solid var(--petal); box-shadow: 0 20px 60px rgba(0,0,0,.15);
+    }
+    .story-img-inset img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .story-float-quote {
+      position: absolute; top: 40px; left: -28px;
+      background: var(--white); padding: 22px 28px; border-radius: 12px;
+      box-shadow: 0 16px 48px rgba(0,0,0,.12); max-width: 220px;
+    }
+    .story-float-quote p { font-family: var(--fd); font-size: 1rem; font-style: italic; color: var(--dark); line-height: 1.5; }
+    .story-float-quote cite { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rose); margin-top: 8px; display: block; }
+    .story-text { padding-bottom: 48px; }
+    .story-text p { font-size: 1.02rem; line-height: 1.85; color: var(--text); margin-top: 24px; }
+    .story-text p strong { color: var(--dark); font-weight: 600; }
+    .story-quote-block {
+      border-left: 3px solid var(--rose); padding: 20px 28px; margin: 28px 0;
+      font-family: var(--fd); font-size: 1.45rem; font-style: italic;
+      color: var(--dark); line-height: 1.4; background: rgba(201,144,142,.08); border-radius: 0 8px 8px 0;
+    }
+
+    /* ── NUMBERS STRIP ── */
+    .numbers-strip { background: var(--dark); padding: 88px 52px; }
+    .numbers-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; text-align: center; max-width: var(--max); margin: 0 auto; }
+    .num-item { padding: 0 24px; border-right: 1px solid rgba(255,255,255,.1); }
+    .num-item:last-child { border-right: none; }
+    .num-big { font-family: var(--fd); font-size: 3.8rem; font-weight: 400; color: var(--white); line-height: 1; }
+    .num-label { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.42); margin-top: 10px; }
+
+    /* ── METHOD PILLARS ── */
+    .method { background: var(--cream); }
+    .pillars { display: grid; grid-template-columns: repeat(3,1fr); gap: 28px; margin-top: 64px; }
+    .pillar { background: var(--white); border-radius: 8px; overflow: hidden; border: 1px solid rgba(201,144,142,.12); transition: transform .3s, box-shadow .3s; }
+    .pillar:hover { transform: translateY(-8px); box-shadow: 0 24px 60px rgba(201,144,142,.2); }
+    .pillar-img { aspect-ratio: 16/9; overflow: hidden; position: relative; }
+    .pillar-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+    .pillar:hover .pillar-img img { transform: scale(1.05); }
+    .pillar-img-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, rgba(26,26,26,.5) 100%); }
+    .pillar-num-overlay { position: absolute; bottom: 16px; left: 20px; font-family: var(--fd); font-size: 3rem; font-weight: 300; color: rgba(255,255,255,.7); line-height: 1; }
+    .pillar-body { padding: 32px 32px 36px; }
+    .pillar-body h3 { font-family: var(--fd); font-size: 1.5rem; font-weight: 500; color: var(--dark); margin-bottom: 12px; }
+    .pillar-body p { font-size: .9rem; line-height: 1.75; color: var(--muted); }
+
+    /* ── OFFERS ── */
+    .offers { background: var(--dark); padding: 108px 52px; }
+    .offers h2 { color: var(--white); }
+    .offers .section-label { color: var(--rose-lt); }
+    .offers .section-label::before { background: var(--rose-lt); }
+    .offers .section-intro { color: rgba(255,255,255,.5); }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 64px; }
+    .card {
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
+      border-radius: 8px; overflow: hidden;
+      display: flex; flex-direction: column;
+      text-decoration: none; transition: background .3s, transform .3s, border-color .3s;
+    }
+    .card:hover { background: rgba(201,144,142,.12); transform: translateY(-6px); border-color: rgba(201,144,142,.45); }
+    .card-img { aspect-ratio: 16/9; overflow: hidden; position: relative; }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+    .card:hover .card-img img { transform: scale(1.06); }
+    .card-img-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 30%, rgba(26,26,26,.8) 100%); }
+    .card-badge { position: absolute; top: 16px; left: 16px; background: var(--rose); color: var(--white); font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 5px 13px; border-radius: 50px; }
+    .card-body { padding: 28px 28px 32px; flex: 1; display: flex; flex-direction: column; gap: 14px; }
+    .card h3 { font-family: var(--fd); font-size: 1.6rem; font-weight: 400; color: var(--white); line-height: 1.2; }
+    .card p { font-size: .88rem; line-height: 1.72; color: rgba(255,255,255,.5); flex: 1; }
+    .card-price { font-family: var(--fd); font-size: 1.9rem; font-weight: 500; color: var(--rose-lt); }
+    .card-price small { font-size: 1.1rem; text-decoration: line-through; color: rgba(255,255,255,.28); margin-right: 8px; }
+    .card-cta { display: flex; align-items: center; gap: 8px; color: var(--rose-lt); font-size: .83rem; font-weight: 600; letter-spacing: .06em; margin-top: auto; }
+    .card-cta-arrow { transition: transform .2s; }
+    .card:hover .card-cta-arrow { transform: translateX(6px); }
+
+    /* ── IS THIS YOU ── */
+    .ity { background: var(--petal); }
+    .ity-top { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: start; }
+    .ity-img { border-radius: 8px; overflow: hidden; aspect-ratio: 4/5; }
+    .ity-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ity-content { padding-top: 12px; }
+    .ity-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px; }
+    .ity-col h3 { font-family: var(--fd); font-size: 1.6rem; font-weight: 400; color: var(--dark); margin-bottom: 24px; }
+    .ity-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .ity-list li { display: flex; align-items: flex-start; gap: 14px; font-size: .95rem; line-height: 1.65; color: var(--text); }
+    .ity-check { flex-shrink: 0; width: 26px; height: 26px; background: var(--rose); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 700; margin-top: 1px; }
+    .ity-x { flex-shrink: 0; width: 26px; height: 26px; background: rgba(201,144,142,.18); color: var(--rose); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .82rem; font-weight: 700; margin-top: 1px; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { background: var(--cream); }
+    .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 64px; }
+    .testi { background: var(--white); border-radius: 8px; padding: 36px; border: 1px solid rgba(201,144,142,.1); transition: box-shadow .3s; }
+    .testi:hover { box-shadow: 0 16px 48px rgba(201,144,142,.15); }
+    .stars { color: var(--rose); font-size: .9rem; letter-spacing: 2px; margin-bottom: 18px; }
+    .testi-quote { font-family: var(--fd); font-size: 1.12rem; font-style: italic; line-height: 1.65; color: var(--dark); margin-bottom: 28px; }
+    .testi-author { display: flex; align-items: center; gap: 14px; }
+    .testi-avatar { width: 48px; height: 48px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+    .testi-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .testi-name { font-weight: 700; font-size: .86rem; color: var(--dark); }
+    .testi-handle { font-size: .76rem; color: var(--muted); }
+    .testi-result { display: inline-block; background: rgba(201,144,142,.14); color: var(--rose-dk); font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 4px 11px; border-radius: 50px; margin-top: 6px; }
+
+    /* ── BIG CTA ── */
+    .big-cta {
+      position: relative; overflow: hidden;
+      padding: 120px 52px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    .big-cta-bg { position: absolute; inset: 0; }
+    .big-cta-bg img { width: 100%; height: 100%; object-fit: cover; }
+    .big-cta-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(26,26,26,.88) 0%, rgba(166,111,109,.75) 100%); }
+    .big-cta-content { position: relative; z-index: 1; }
+    .big-cta-content h2 { font-family: var(--fd); font-size: clamp(2.4rem,5vw,4.2rem); font-weight: 400; color: var(--white); line-height: 1.08; max-width: 700px; margin: 0 auto 24px; }
+    .big-cta-content h2 em { font-style: italic; color: var(--rose-lt); }
+    .big-cta-content p { font-size: 1.05rem; color: rgba(255,255,255,.75); max-width: 500px; margin: 0 auto 44px; line-height: 1.75; }
+    .btn-white { display: inline-block; background: var(--white); color: var(--rose-dk); padding: 18px 48px; border-radius: 50px; font-weight: 700; font-size: .95rem; letter-spacing: .04em; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+    .btn-white:hover { transform: translateY(-3px); box-shadow: 0 16px 48px rgba(0,0,0,.2); }
+
+    /* ── IG STRIP ── */
+    .ig-strip { background: var(--dark); }
+    .ig-strip-header { padding: 48px 52px 0; text-align: center; }
+    .ig-strip-header p { font-size: .8rem; color: rgba(255,255,255,.45); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 28px; }
+    .ig-strip-header a { color: var(--rose-lt); text-decoration: none; font-weight: 600; }
+    .ig-strip-header a:hover { color: var(--white); }
+    .ig-grid { display: grid; grid-template-columns: repeat(6,1fr); }
+    .ig-tile { aspect-ratio: 1; overflow: hidden; position: relative; }
+    .ig-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .45s, filter .45s; filter: brightness(.82) saturate(.9); }
+    .ig-tile:hover img { transform: scale(1.08); filter: brightness(1) saturate(1.1); }
+    .ig-tile-overlay { position: absolute; inset: 0; background: rgba(201,144,142,.6); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity .3s; }
+    .ig-tile:hover .ig-tile-overlay { opacity: 1; }
+    .ig-tile-overlay span { color: var(--white); font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+
+    /* ── FOOTER ── */
+    footer { background: #111111; padding: 80px 52px 44px; }
+    .footer-inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 64px; padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,.07); margin-bottom: 40px; }
+    .footer-brand-name { font-family: var(--fd); font-size: 1.9rem; font-weight: 400; color: var(--white); margin-bottom: 14px; }
+    .footer-brand-desc { font-size: .88rem; color: rgba(255,255,255,.4); line-height: 1.75; max-width: 290px; }
+    .footer-social { display: flex; gap: 12px; margin-top: 24px; }
+    .footer-social a { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.5); font-size: .85rem; text-decoration: none; transition: border-color .2s, color .2s; }
+    .footer-social a:hover { border-color: var(--rose); color: var(--rose-lt); }
+    .footer-col h4 { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-lt); margin-bottom: 22px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 13px; }
+    .footer-col ul a { font-size: .88rem; color: rgba(255,255,255,.45); text-decoration: none; transition: color .2s; }
+    .footer-col ul a:hover { color: var(--white); }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .footer-bottom p { font-size: .78rem; color: rgba(255,255,255,.26); }
+    .footer-bottom a { color: rgba(255,255,255,.38); text-decoration: none; transition: color .2s; }
+    .footer-bottom a:hover { color: var(--rose-lt); }
+
+    /* ── FLOATS ── */
+    .float-wrap { position: fixed; bottom: 28px; right: 28px; z-index: 150; display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+    .float-btn { display: flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 50px; font-size: .82rem; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 6px 24px rgba(0,0,0,.22); transition: transform .2s, box-shadow .2s; }
+    .float-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 36px rgba(0,0,0,.28); }
+    .float-wa { background: #25D366; color: var(--white); }
+    .float-call { background: var(--rose); color: var(--white); }
+
+    /* ── ANIMATIONS ── */
+    .fade-up { opacity: 0; transform: translateY(32px); transition: opacity .7s ease, transform .7s ease; }
+    .fade-up.visible { opacity: 1; transform: none; }
+    .fade-up:nth-child(2) { transition-delay: .1s; }
+    .fade-up:nth-child(3) { transition-delay: .2s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .hero { grid-template-columns: 1fr 1fr; }
+      .hero-left { padding: 130px 48px 80px; }
+    }
+    @media (max-width: 900px) {
+      nav { padding: 0 24px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-left { padding: 120px 28px 64px; }
+      .hero-right { height: 420px; }
+      .hero-float { display: none; }
+      .hero-mini-stats { gap: 0; }
+      section { padding: 72px 28px; }
+      .story-inner { grid-template-columns: 1fr; gap: 60px; }
+      .story-imgs { padding-bottom: 48px; }
+      .story-img-inset { right: -20px; }
+      .pillars, .cards, .testi-grid { grid-template-columns: 1fr; }
+      .ity-top { grid-template-columns: 1fr; gap: 40px; }
+      .ity-img { display: none; }
+      .ity-cols { grid-template-columns: 1fr; }
+      .numbers-grid { grid-template-columns: repeat(2,1fr); gap: 40px; }
+      .num-item { border-right: none; padding: 0; }
+      .numbers-strip { padding: 72px 28px; }
+      .ig-grid { grid-template-columns: repeat(3,1fr); }
+      .footer-inner { grid-template-columns: 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: column; }
+      .social-strip { flex-direction: column; gap: 16px; text-align: center; }
+      .float-btn .label { display: none; }
+      .float-btn { padding: 15px; border-radius: 50%; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 2.6rem; }
+      .hero-btns { flex-direction: column; }
+      .ig-grid { grid-template-columns: repeat(2,1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-logo" href="index.html">Georgia Socials</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="mentorship.html">1:1 Mentorship</a></li>
+    <li><a href="trial-reels.html">Trial Reels</a></li>
+    <li><a href="audits.html">IG Audits</a></li>
+    <li><a href="call.html" class="nav-cta">Book a Call</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html" onclick="document.getElementById('mobileMenu').classList.remove('open')">Home</a>
+  <a href="about.html" onclick="document.getElementById('mobileMenu').classList.remove('open')">About</a>
+  <a href="mentorship.html" onclick="document.getElementById('mobileMenu').classList.remove('open')">1:1 Mentorship</a>
+  <a href="trial-reels.html" onclick="document.getElementById('mobileMenu').classList.remove('open')">Trial Reels</a>
+  <a href="audits.html" onclick="document.getElementById('mobileMenu').classList.remove('open')">IG Audits</a>
+  <a href="call.html" onclick="document.getElementById('mobileMenu').classList.remove('open')">Book a Call</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home" style="padding:0;">
+  <div class="hero-left">
+    <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>Instagram Growth Coach · @georgia.socials</div>
+    <h1>Stop winging it.<br>Start <em>actually</em><br>growing.</h1>
+    <p class="hero-sub">I went from 800 followers and ready to quit — to 3.6M monthly views and £15K in brand deals in a single week. Not luck. Not a massive following. Just one system, applied consistently.</p>
+    <div class="hero-btns">
+      <a href="mentorship.html" class="btn-primary">Work With Me →</a>
+      <a href="trial-reels.html" class="btn-ghost">Get the Trial Reels Guide</a>
+    </div>
+    <div class="hero-mini-stats">
+      <div class="hero-stat"><div class="hero-stat-num">3.6M</div><div class="hero-stat-label">Monthly Views</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">£15K</div><div class="hero-stat-label">Brand Deals / Week</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">50 days</div><div class="hero-stat-label">0 → 10K Followers</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1400&q=90" alt="Georgia — Instagram Growth Coach" loading="eager">
+    <!-- Floating stat card 1 -->
+    <div class="hero-float hero-float-1">
+      <div class="float-num">19K+</div>
+      <div class="float-label">Instagram Followers</div>
+    </div>
+    <!-- Floating badge 2 -->
+    <div class="hero-float hero-float-2">
+      <div class="float-badge">
+        <div class="float-badge-icon">📈</div>
+        <div>
+          <div class="float-badge-text">0 → 10K</div>
+          <div class="float-badge-sub">in 50 days</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<div class="proof-bar">
+  <div class="proof-track">
+    <div class="proof-item">3.6M Monthly Views</div>
+    <div class="proof-item">0 → 10K in 50 Days</div>
+    <div class="proof-item">£15K Brand Deals in One Week</div>
+    <div class="proof-item">19K+ Instagram Followers</div>
+    <div class="proof-item">Fast Growth Without Burnout</div>
+    <div class="proof-item">Trial Reels System</div>
+    <div class="proof-item">Mirror Content Method</div>
+    <div class="proof-item">3.6M Monthly Views</div>
+    <div class="proof-item">0 → 10K in 50 Days</div>
+    <div class="proof-item">£15K Brand Deals in One Week</div>
+    <div class="proof-item">19K+ Instagram Followers</div>
+    <div class="proof-item">Fast Growth Without Burnout</div>
+    <div class="proof-item">Trial Reels System</div>
+    <div class="proof-item">Mirror Content Method</div>
+  </div>
+</div>
+
+<!-- SOCIAL PROOF STRIP -->
+<div class="social-strip">
+  <div class="avatar-stack">
+    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=80&q=80" alt="">
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" alt="">
+    <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=80&q=80" alt="">
+    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=80&q=80" alt="">
+  </div>
+  <p class="social-strip-text"><strong>19,000+ creators</strong> follow @georgia.socials for Instagram growth without the burnout</p>
+</div>
+
+<!-- STORY SECTION -->
+<section class="story">
+  <div class="container">
+    <div class="story-inner">
+      <div class="story-imgs fade-up">
+        <div class="story-img-main">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=88" alt="Georgia creating content">
+        </div>
+        <div class="story-img-inset">
+          <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=500&q=85" alt="Social media growth">
+        </div>
+        <div class="story-float-quote">
+          <p>"Every post actually has a job. That's it. That's the whole secret."</p>
+          <cite>— Georgia, @georgia.socials</cite>
+        </div>
+      </div>
+      <div class="story-text fade-up">
+        <div class="section-label">My Story</div>
+        <h2>I was ready to <em>quit</em></h2>
+        <p>Genuinely. Not just a "it was hard" story. I was posting every single day and my views were tanking, my followers were dropping, and my engagement was basically nonexistent. I was throwing content up because I "had to post today" with zero real strategy behind any of it.</p>
+        <div class="story-quote-block">"Then out of frustration I tried something completely different. I didn't overthink it. I tested, tweaked, posted, repeated."</div>
+        <p>The result? <strong>3.6M monthly views. 10,000+ new followers. And a spike in leads and sales I never thought possible for someone under 10K.</strong> Then I went from 800 followers to 16,000 in 2025 — and signed £15K in brand deals in a single week.</p>
+        <p style="margin-top:36px;">
+          <a href="about.html" class="btn-primary">Read the Full Story →</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS STRIP -->
+<div class="numbers-strip">
+  <div class="numbers-grid">
+    <div class="num-item fade-up"><div class="num-big">3.6M</div><div class="num-label">Monthly Views</div></div>
+    <div class="num-item fade-up"><div class="num-big">50</div><div class="num-label">Days, 0 → 10K Followers</div></div>
+    <div class="num-item fade-up"><div class="num-big">£15K</div><div class="num-label">Brand Deals in One Week</div></div>
+    <div class="num-item fade-up"><div class="num-big">5.0★</div><div class="num-label">Client Rating</div></div>
+  </div>
+</div>
+
+<!-- METHOD PILLARS -->
+<section class="method">
+  <div class="container">
+    <div class="section-label">The Method</div>
+    <h2>Three things that actually<br><em>move the needle</em></h2>
+    <p class="section-intro">Most people are using reels wrong. This isn't about posting more. It's about posting with a point.</p>
+    <div class="pillars">
+      <div class="pillar fade-up">
+        <div class="pillar-img">
+          <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=700&q=82" alt="Trial Reels">
+          <div class="pillar-img-overlay"></div>
+          <div class="pillar-num-overlay">01</div>
+        </div>
+        <div class="pillar-body">
+          <h3>Trial Reels That Convert</h3>
+          <p>Not just viral — strategically viral. The Trial Reels method is designed to reach thousands of non-followers every week and turn them into ready-to-buy followers. This is the system behind 3.6M monthly views.</p>
+        </div>
+      </div>
+      <div class="pillar fade-up">
+        <div class="pillar-img">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=700&q=82" alt="Mirror Content">
+          <div class="pillar-img-overlay"></div>
+          <div class="pillar-num-overlay">02</div>
+        </div>
+        <div class="pillar-body">
+          <h3>Mirror Content</h3>
+          <p>Forget hooks — mirrors put language to a feeling your viewers didn't know how to express. When your content makes someone feel truly seen, they don't just follow. They stay, they share, they buy.</p>
+        </div>
+      </div>
+      <div class="pillar fade-up">
+        <div class="pillar-img">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=82" alt="Intentional Strategy">
+          <div class="pillar-img-overlay"></div>
+          <div class="pillar-num-overlay">03</div>
+        </div>
+        <div class="pillar-body">
+          <h3>Intentional Strategy</h3>
+          <p>Brands pay because when they land on your page, you look like someone who has their sh*t together. Every post needs a job. I'll teach you to give it one — and make it work for you long after you've posted.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offers">
+  <div class="container">
+    <div class="section-label">Work With Me</div>
+    <h2>Pick your <em>starting point</em></h2>
+    <p class="section-intro">From self-paced guides to hands-on mentorship — everything built around one goal: real growth, without the burnout.</p>
+    <div class="cards">
+      <a href="trial-reels.html" class="card fade-up">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1483736762161-1d107f3c78e1?auto=format&fit=crop&w=700&q=82" alt="Trial Reels Guide">
+          <div class="card-img-overlay"></div>
+          <span class="card-badge">Best Seller ✦</span>
+        </div>
+        <div class="card-body">
+          <h3>Ultimate Trial Reels Guide</h3>
+          <p>The exact system behind 3.6M monthly views. Step-by-step, plug-and-play, no fluff. Start growing this week.</p>
+          <div class="card-price">£24</div>
+          <div class="card-cta">Get the Guide <span class="card-cta-arrow">→</span></div>
+        </div>
+      </a>
+      <a href="blueprint.html" class="card fade-up">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=82" alt="Viral Reels Blueprint">
+          <div class="card-img-overlay"></div>
+          <span class="card-badge">On Sale</span>
+        </div>
+        <div class="card-body">
+          <h3>Viral Reels Blueprint</h3>
+          <p>Learn the viral reel formula so you can create consistently high-performing content every single time.</p>
+          <div class="card-price"><small>£26</small>£17</div>
+          <div class="card-cta">Get the Blueprint <span class="card-cta-arrow">→</span></div>
+        </div>
+      </a>
+      <a href="mentorship.html" class="card fade-up">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=82" alt="1:1 Mentorship">
+          <div class="card-img-overlay"></div>
+          <span class="card-badge" style="background:rgba(255,255,255,.15);backdrop-filter:blur(8px);">1:1 · 5.0★</span>
+        </div>
+        <div class="card-body">
+          <h3>Private Strategy Call</h3>
+          <p>60 minutes. We look at your whole account, find what's holding you back, and leave with a clear plan.</p>
+          <div class="card-price">£125</div>
+          <div class="card-cta">Book Your Session <span class="card-cta-arrow">→</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- IS THIS YOU -->
+<section class="ity">
+  <div class="container">
+    <div class="ity-top">
+      <div class="ity-img fade-up">
+        <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=88" alt="Creator feeling stuck">
+      </div>
+      <div class="ity-content fade-up">
+        <div class="section-label">Sound Familiar?</div>
+        <h2>You're doing everything<br><em>"right"</em> and nothing's working</h2>
+        <div class="ity-cols">
+          <div class="ity-col">
+            <h3>You're probably feeling:</h3>
+            <ul class="ity-list">
+              <li><span class="ity-x">×</span>Posting every day but views are tanking</li>
+              <li><span class="ity-x">×</span>Watching smaller accounts blow past you</li>
+              <li><span class="ity-x">×</span>Spending hours on content that gets 200 views</li>
+              <li><span class="ity-x">×</span>Trying every hook format with no real results</li>
+              <li><span class="ity-x">×</span>Knowing you have something to offer — but no one notices</li>
+            </ul>
+          </div>
+          <div class="ity-col">
+            <h3>What's possible instead:</h3>
+            <ul class="ity-list">
+              <li><span class="ity-check">✓</span>New followers arriving while you sleep</li>
+              <li><span class="ity-check">✓</span>Brand deals landing in your DMs</li>
+              <li><span class="ity-check">✓</span>Content working for weeks after you post</li>
+              <li><span class="ity-check">✓</span>A clear repeatable system that removes guesswork</li>
+              <li><span class="ity-check">✓</span>Monetising at any follower count</li>
+            </ul>
+          </div>
+        </div>
+        <p style="margin-top:40px;"><a href="call.html" class="btn-primary">Let's Fix This Together →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-label">Client Wins</div>
+    <h2>The results speak<br>for <em>themselves</em></h2>
+    <div class="testi-grid">
+      <div class="testi fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"I went from 1,200 to 8,400 followers in 6 weeks using Georgia's Trial Reels method. My DMs are full of brand enquiries now. I honestly thought it would take me years to get here."</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=100&q=80" alt=""></div>
+          <div>
+            <div class="testi-name">[PROTOTYPE] — Client name</div>
+            <div class="testi-handle">@[PROTOTYPE]</div>
+            <span class="testi-result">+7,200 followers in 6 weeks</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"The strategy call was the best £125 I've ever spent. Georgia looked at my whole account and immediately spotted what was holding me back. First brand deal landed 3 weeks later."</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=100&q=80" alt=""></div>
+          <div>
+            <div class="testi-name">[PROTOTYPE] — Client name</div>
+            <div class="testi-handle">@[PROTOTYPE]</div>
+            <span class="testi-result">First brand deal in 3 weeks</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"I bought the Trial Reels Guide on Friday, posted Saturday, and by Monday it had 42K views. I'd been stuck under 500 views for months. This thing is actually insane."</p>
+        <div class="testi-author">
+          <div class="testi-avatar"><img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=100&q=80" alt=""></div>
+          <div>
+            <div class="testi-name">[PROTOTYPE] — Client name</div>
+            <div class="testi-handle">@[PROTOTYPE]</div>
+            <span class="testi-result">42K views on first trial reel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIG CTA -->
+<div class="big-cta fade-up">
+  <div class="big-cta-bg">
+    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1600&q=85" alt="">
+  </div>
+  <div class="big-cta-overlay"></div>
+  <div class="big-cta-content">
+    <h2>Ready to stop guessing and start <em>growing</em>?</h2>
+    <p>Book a free discovery call. We look at your account, find exactly what's holding you back, and map out a plan that actually works.</p>
+    <a href="call.html" class="btn-white">Book Your Free Discovery Call</a>
+  </div>
+</div>
+
+<!-- IG STRIP -->
+<div class="ig-strip">
+  <div class="ig-strip-header">
+    <p>Follow along → <a href="https://www.instagram.com/georgia.socials/" target="_blank">@georgia.socials</a></p>
+  </div>
+  <div class="ig-grid">
+    <div class="ig-tile"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=500&q=82" alt=""><div class="ig-tile-overlay"><span>Instagram</span></div></div>
+    <div class="ig-tile"><img src="https://images.unsplash.com/photo-1596815064285-45ed8a9c0463?auto=format&fit=crop&w=500&q=82" alt=""><div class="ig-tile-overlay"><span>Instagram</span></div></div>
+    <div class="ig-tile"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=500&q=82" alt=""><div class="ig-tile-overlay"><span>Instagram</span></div></div>
+    <div class="ig-tile"><img src="https://images.unsplash.com/photo-1519985176271-adb1088fa94c?auto=format&fit=crop&w=500&q=82" alt=""><div class="ig-tile-overlay"><span>Instagram</span></div></div>
+    <div class="ig-tile"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=500&q=82" alt=""><div class="ig-tile-overlay"><span>Instagram</span></div></div>
+    <div class="ig-tile"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=500&q=82" alt=""><div class="ig-tile-overlay"><span>Instagram</span></div></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Georgia Socials</div>
+      <p class="footer-brand-desc">Fast growth without burnout. Instagram mentorship, strategy and tools for creators who are serious about building something real.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/georgia.socials/" target="_blank" title="Instagram">✦</a>
+        <a href="https://www.threads.com/@georgia.socials" target="_blank" title="Threads">⊕</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="trial-reels.html">Trial Reels Guide</a></li>
+        <li><a href="blueprint.html">Viral Reels Blueprint</a></li>
+        <li><a href="audits.html">IG Audits</a></li>
+        <li><a href="mentorship.html">1:1 Mentorship</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="call.html">Book a Free Call</a></li>
+        <li><a href="https://www.instagram.com/georgia.socials/" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Georgia Socials · All rights reserved</p>
+    <p>Website by <a href="https://kolczonay.com" target="_blank">Kolczonay</a></p>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-wrap">
+  <a href="https://wa.me/[PROTOTYPE]" class="float-btn float-wa" target="_blank">
+    <span>💬</span><span class="label">WhatsApp</span>
+  </a>
+  <a href="call.html" class="float-btn float-call">
+    <span>📅</span><span class="label">Book a Call</span>
+  </a>
+</div>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 50));
+  document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileMenu').classList.add('open'));
+  document.getElementById('mobileClose').addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 90);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

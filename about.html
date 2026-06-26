@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Georgia | From 800 Followers to 3.6M Views | @georgia.socials</title>
+  <meta name="description" content="I was ready to quit Instagram. Then I discovered something. Here's the full story behind 3.6M monthly views, 19K followers and £15K in brand deals.">
+  <link rel="canonical" href="https://georgiasocials.com/about.html">
+  <meta property="og:title" content="About Georgia Socials — The Real Story"><meta property="og:url" content="https://georgiasocials.com/about.html"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--cream:#F9F4EF;--petal:#F2E0D5;--rose:#C9908E;--rose-lt:#E4B8B6;--rose-dk:#A66F6D;--dark:#1A1A1A;--text:#3D3330;--muted:#9A8080;--white:#FFFFFF;--fd:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',-apple-system,sans-serif;--max:1240px;}
+    html{scroll-behavior:smooth;}body{font-family:var(--fb);background:var(--cream);color:var(--text);overflow-x:hidden;}
+    nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 52px;height:74px;display:flex;align-items:center;justify-content:space-between;background:rgba(249,244,239,.97);box-shadow:0 1px 28px rgba(0,0,0,.07);}
+    .nav-logo{font-family:var(--fd);font-size:1.6rem;font-weight:500;color:var(--dark);text-decoration:none;letter-spacing:.04em;}
+    .nav-links{display:flex;align-items:center;gap:36px;list-style:none;}
+    .nav-links a{font-size:.76rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;}
+    .nav-links a:hover,.nav-links a.active{color:var(--rose);}
+    .nav-cta{background:var(--rose);color:var(--white)!important;padding:11px 24px;border-radius:50px;font-weight:600!important;transition:background .2s!important;}
+    .nav-cta:hover{background:var(--rose-dk)!important;}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+    .hamburger span{display:block;width:24px;height:2px;background:var(--dark);border-radius:2px;}
+    .mobile-menu{display:none;position:fixed;inset:0;background:var(--cream);z-index:199;flex-direction:column;align-items:center;justify-content:center;gap:40px;}
+    .mobile-menu.open{display:flex;}.mobile-menu a{font-family:var(--fd);font-size:2.2rem;color:var(--dark);text-decoration:none;}
+    .mobile-close{position:absolute;top:28px;right:36px;font-size:2rem;background:none;border:none;color:var(--dark);cursor:pointer;}
+
+    /* PAGE HERO — FULL BLEED WITH IMAGE */
+    .page-hero{position:relative;height:72vh;min-height:500px;display:flex;align-items:flex-end;overflow:hidden;}
+    .page-hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;}
+    .page-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,26,26,.85) 0%,rgba(26,26,26,.3) 60%,transparent 100%);}
+    .page-hero-content{position:relative;z-index:1;padding:0 52px 80px;max-width:var(--max);width:100%;margin:0 auto;}
+    .page-hero .eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-lt);margin-bottom:18px;}
+    .page-hero h1{font-family:var(--fd);font-size:clamp(3rem,6vw,5.5rem);font-weight:400;color:var(--white);line-height:1.04;}
+    .page-hero h1 em{font-style:italic;color:var(--rose-lt);}
+
+    section{padding:96px 52px;}.container{max-width:var(--max);margin:0 auto;}
+    .section-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-bottom:18px;display:flex;align-items:center;gap:14px;}
+    .section-label::before{content:'';display:block;width:32px;height:1px;background:var(--rose);}
+    h2{font-family:var(--fd);font-size:clamp(2.2rem,4vw,3.4rem);font-weight:400;line-height:1.08;color:var(--dark);}h2 em{font-style:italic;color:var(--rose);}
+    .btn-primary{display:inline-block;background:var(--rose);color:var(--white);padding:16px 36px;border-radius:50px;font-weight:600;font-size:.9rem;letter-spacing:.04em;text-decoration:none;transition:background .2s,transform .2s;}
+    .btn-primary:hover{background:var(--rose-dk);transform:translateY(-2px);}
+
+    /* STORY GRID */
+    .story-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:80px;align-items:start;}
+    .story-img-wrap{position:sticky;top:100px;}
+    .story-img-main{border-radius:8px;overflow:hidden;aspect-ratio:3/4;}
+    .story-img-main img{width:100%;height:100%;object-fit:cover;display:block;}
+    .story-img-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;}
+    .story-img-pair img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block;}
+    .story-text{display:flex;flex-direction:column;gap:28px;}
+    .story-text p{font-size:1.02rem;line-height:1.88;color:var(--text);}
+    .story-text p strong{color:var(--dark);font-weight:600;}
+    .pullquote{border-left:3px solid var(--rose);padding:22px 28px;font-family:var(--fd);font-size:1.5rem;font-style:italic;color:var(--dark);line-height:1.4;background:var(--petal);border-radius:0 8px 8px 0;}
+
+    /* STATS BAND */
+    .stats-band{background:var(--rose);padding:80px 52px;}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;text-align:center;max-width:var(--max);margin:0 auto;}
+    .stat-item{padding:0 24px;border-right:1px solid rgba(255,255,255,.22);}
+    .stat-item:last-child{border-right:none;}
+    .stat-num{font-family:var(--fd);font-size:3.5rem;font-weight:400;color:var(--white);line-height:1;}
+    .stat-label{font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:10px;}
+
+    /* TIMELINE */
+    .timeline-section{background:var(--petal);}
+    .timeline{display:flex;flex-direction:column;margin-top:60px;position:relative;}
+    .timeline::before{content:'';position:absolute;left:27px;top:24px;bottom:24px;width:2px;background:linear-gradient(to bottom,var(--rose),var(--rose-lt));}
+    .tl-item{display:grid;grid-template-columns:56px 1fr;gap:36px;padding:36px 0;border-bottom:1px solid rgba(201,144,142,.15);}
+    .tl-item:last-child{border-bottom:none;}
+    .tl-dot{width:54px;height:54px;border-radius:50%;background:var(--rose);color:var(--white);font-family:var(--fd);font-size:1.2rem;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;z-index:1;box-shadow:0 4px 20px rgba(201,144,142,.35);}
+    .tl-body h3{font-family:var(--fd);font-size:1.55rem;font-weight:500;color:var(--dark);margin-bottom:6px;}
+    .tl-tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:12px;display:block;}
+    .tl-body p{font-size:.93rem;line-height:1.78;color:var(--muted);}
+
+    /* VALUES */
+    .values-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:56px;}
+    .value-card{background:var(--white);border:1px solid rgba(201,144,142,.12);border-radius:8px;overflow:hidden;transition:transform .3s,box-shadow .3s;}
+    .value-card:hover{transform:translateY(-4px);box-shadow:0 16px 48px rgba(201,144,142,.15);}
+    .value-img{aspect-ratio:16/7;overflow:hidden;}
+    .value-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;}
+    .value-card:hover .value-img img{transform:scale(1.04);}
+    .value-body{padding:32px 32px 36px;}
+    .value-icon{font-size:1.6rem;margin-bottom:14px;}
+    .value-body h3{font-family:var(--fd);font-size:1.45rem;font-weight:500;color:var(--dark);margin-bottom:10px;}
+    .value-body p{font-size:.88rem;line-height:1.75;color:var(--muted);}
+
+    /* CTA */
+    .about-cta{position:relative;overflow:hidden;padding:120px 52px;display:flex;align-items:center;justify-content:center;text-align:center;}
+    .cta-bg-img{position:absolute;inset:0;}<br>
+    .cta-bg-img img{width:100%;height:100%;object-fit:cover;}
+    .cta-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,26,26,.9),rgba(166,111,109,.8));}
+    .cta-content{position:relative;z-index:1;}
+    .cta-content h2{font-family:var(--fd);font-size:clamp(2.4rem,5vw,4rem);font-weight:400;color:var(--white);line-height:1.08;margin-bottom:20px;}
+    .cta-content h2 em{font-style:italic;color:var(--rose-lt);}
+    .cta-content p{font-size:1rem;color:rgba(255,255,255,.68);max-width:500px;margin:0 auto 40px;line-height:1.75;}
+    .btn-white{display:inline-block;background:var(--white);color:var(--rose-dk);padding:18px 48px;border-radius:50px;font-weight:700;font-size:.95rem;letter-spacing:.04em;text-decoration:none;transition:transform .2s,box-shadow .2s;}
+    .btn-white:hover{transform:translateY(-3px);box-shadow:0 16px 48px rgba(0,0,0,.2);}
+
+    footer{background:#111111;padding:72px 52px 44px;}
+    .footer-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:64px;padding-bottom:52px;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:36px;}
+    .footer-brand-name{font-family:var(--fd);font-size:1.9rem;font-weight:400;color:var(--white);margin-bottom:14px;}
+    .footer-brand-desc{font-size:.88rem;color:rgba(255,255,255,.4);line-height:1.75;max-width:290px;}
+    .footer-col h4{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-lt);margin-bottom:22px;}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:13px;}
+    .footer-col ul a{font-size:.88rem;color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s;}
+    .footer-col ul a:hover{color:var(--white);}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    .footer-bottom p{font-size:.78rem;color:rgba(255,255,255,.26);}
+    .footer-bottom a{color:rgba(255,255,255,.38);text-decoration:none;}
+    .float-wrap{position:fixed;bottom:28px;right:28px;z-index:150;display:flex;flex-direction:column;gap:12px;align-items:flex-end;}
+    .float-btn{display:flex;align-items:center;gap:10px;padding:13px 22px;border-radius:50px;font-size:.82rem;font-weight:600;text-decoration:none;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.22);transition:transform .2s;}
+    .float-btn:hover{transform:translateY(-2px);}.float-wa{background:#25D366;color:var(--white);}.float-call{background:var(--rose);color:var(--white);}
+    .fade-up{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease;}.fade-up.visible{opacity:1;transform:none;}
+    @media(max-width:900px){nav{padding:0 24px;}.nav-links{display:none;}.hamburger{display:flex;}.page-hero{height:60vh;}.page-hero-content{padding:0 28px 56px;}section{padding:72px 28px;}.story-grid{grid-template-columns:1fr;}.story-img-wrap{position:static;}.values-grid,.stats-grid{grid-template-columns:1fr 1fr;}.stat-item{border-right:none;padding-bottom:20px;}.about-cta{padding:80px 28px;}.footer-inner{grid-template-columns:1fr;gap:36px;}.footer-bottom{flex-direction:column;}.float-btn .label{display:none;}.float-btn{padding:15px;border-radius:50%;}}
+  </style>
+</head>
+<body>
+<nav id="nav">
+  <a class="nav-logo" href="index.html">Georgia Socials</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html" class="active">About</a></li>
+    <li><a href="mentorship.html">1:1 Mentorship</a></li><li><a href="trial-reels.html">Trial Reels</a></li>
+    <li><a href="audits.html">IG Audits</a></li><li><a href="call.html" class="nav-cta">Book a Call</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html">Home</a><a href="about.html">About</a>
+  <a href="mentorship.html">1:1 Mentorship</a><a href="trial-reels.html">Trial Reels</a>
+  <a href="audits.html">IG Audits</a><a href="call.html">Book a Call</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg">
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1800&q=88" alt="Georgia Socials" loading="eager">
+  </div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="eyebrow">The Story</div>
+    <h1>I was posting every day<br>and <em>getting nowhere</em></h1>
+  </div>
+</div>
+
+<!-- STORY LONG-FORM -->
+<section style="background:var(--cream);">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-img-wrap fade-up">
+        <div class="story-img-main">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=88" alt="Georgia working">
+        </div>
+        <div class="story-img-pair">
+          <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?auto=format&fit=crop&w=400&q=82" alt="Content creation">
+          <img src="https://images.unsplash.com/photo-1484788984921-03950022c9ef?auto=format&fit=crop&w=400&q=82" alt="Strategy">
+        </div>
+      </div>
+      <div class="story-text fade-up">
+        <div class="section-label">Hey, I'm Georgia 👋</div>
+        <h2>Real creator.<br>Real results.<br><em>No fluff.</em></h2>
+        <p>I'm an Instagram growth coach and creator — but before any of that, I was just someone who really wanted Instagram to work and couldn't understand why it wasn't.</p>
+        <p>I was showing up. Posting consistently. Trying every trend, every hook format, every "hack" I could find. And my views were tanking. My followers were dropping. My engagement was basically nonexistent. <strong>I was genuinely ready to give it all up.</strong></p>
+        <div class="pullquote">"My views were so low. My followers dipped. Engagement? Basically nonexistent. I was ready to quit."</div>
+        <p>Then out of pure frustration, I tried something different. A way of posting I now call Trial Reels — designed to fail first, then find its audience. I didn't overthink it. I tested, tweaked, posted, repeated.</p>
+        <p>The result? <strong>3.6M monthly views. 10,000+ new followers. A spike in leads that I never knew was possible for someone under 10K.</strong> Then in 2025, I went from 800 followers to 16,000 — and signed £15K in brand deals in a single week.</p>
+        <p>Here's what I figured out: brands aren't paying you because you post a lot. They pay because when they land on your page, you look like someone who actually has their sh*t together. <strong>Every post needs a job. I'll show you how to give it one.</strong></p>
+        <a href="call.html" class="btn-primary">Work With Georgia →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+  <div class="stats-grid">
+    <div class="stat-item fade-up"><div class="stat-num">3.6M</div><div class="stat-label">Monthly Views</div></div>
+    <div class="stat-item fade-up"><div class="stat-num">50</div><div class="stat-label">Days, 0 → 10K</div></div>
+    <div class="stat-item fade-up"><div class="stat-num">£15K</div><div class="stat-label">Brand Deals in One Week</div></div>
+    <div class="stat-item fade-up"><div class="stat-num">19K+</div><div class="stat-label">Followers &amp; Growing</div></div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<section class="timeline-section">
+  <div class="container">
+    <div class="section-label">The Journey</div>
+    <h2>How we got <em>here</em></h2>
+    <div class="timeline">
+      <div class="tl-item fade-up"><div class="tl-dot">1</div><div class="tl-body"><span class="tl-tag">The Low Point</span><h3>Ready to quit — completely</h3><p>Views tanking. Followers dropping. Posting every day with zero return. I was doing everything "right" and nothing was working. The algorithm felt personally rigged against me.</p></div></div>
+      <div class="tl-item fade-up"><div class="tl-dot">2</div><div class="tl-body"><span class="tl-tag">The Experiment</span><h3>Trying Trial Reels out of frustration</h3><p>Didn't plan it for weeks. Just tried a completely different approach — the one I now call Trial Reels. Test. Tweak. Post. Repeat. Designed to fail first so it can find the right audience.</p></div></div>
+      <div class="tl-item fade-up"><div class="tl-dot">3</div><div class="tl-body"><span class="tl-tag">The Breakthrough</span><h3>3.6M views. 10,000+ new followers.</h3><p>Reached over 100,000 non-followers. Added 4,000 to my mailing list. And the leads — a spike I'd never seen before, even under 10K followers.</p></div></div>
+      <div class="tl-item fade-up"><div class="tl-dot">4</div><div class="tl-body"><span class="tl-tag">The Mirror Discovery</span><h3>Moving beyond hooks — to mirrors</h3><p>Hooks grab attention. But mirrors make people feel seen. The mirror method puts language to a feeling your viewers couldn't express — and that's when shares and retention went through the roof.</p></div></div>
+      <div class="tl-item fade-up"><div class="tl-dot">5</div><div class="tl-body"><span class="tl-tag">Today</span><h3>£15K in brand deals. Teaching others.</h3><p>19K+ followers. 3.6M monthly views. Signing £15K in brand deals in one week. And sharing every piece of what I've learned so you don't have to figure it out the hard way.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section style="background:var(--cream);">
+  <div class="container">
+    <div class="section-label">What I Stand For</div>
+    <h2>The principles behind <em>everything</em></h2>
+    <div class="values-grid">
+      <div class="value-card fade-up">
+        <div class="value-img"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=700&q=82" alt="Strategy"></div>
+        <div class="value-body"><div class="value-icon">✦</div><h3>Every post has a job</h3><p>I'm not throwing stuff up because I "have to post today." Every caption, every reel, every story is either building trust, showing what I do, or moving someone closer to working with me.</p></div>
+      </div>
+      <div class="value-card fade-up">
+        <div class="value-img"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=82" alt="Mirror content"></div>
+        <div class="value-body"><div class="value-icon">🪞</div><h3>Make people feel seen</h3><p>The best content doesn't just hook people — it mirrors them. Puts language to a feeling they couldn't express. When you do that consistently, you don't just get followers. You build a community.</p></div>
+      </div>
+      <div class="value-card fade-up">
+        <div class="value-img"><img src="https://images.unsplash.com/photo-1519985176271-adb1088fa94c?auto=format&fit=crop&w=700&q=82" alt="Growth without burnout"></div>
+        <div class="value-body"><div class="value-icon">📈</div><h3>Fast growth without burnout</h3><p>Growth doesn't mean posting 3 times a day. It means having a system that works — repeatable, plug-and-play — so you can show up with intention, not desperation.</p></div>
+      </div>
+      <div class="value-card fade-up">
+        <div class="value-img"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=82" alt="Monetise at any size"></div>
+        <div class="value-body"><div class="value-icon">💰</div><h3>Monetise at any size</h3><p>You don't need 100K followers to sign brand deals. You need to look like someone who has their sh*t together. I'll show you how to build a page that converts — at 800 followers or 80K.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="about-cta fade-up">
+  <div class="cta-bg-img"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1600&q=85" alt=""></div>
+  <div class="cta-overlay"></div>
+  <div class="cta-content">
+    <h2>Let's build your <em>Instagram</em> together</h2>
+    <p>Book a free discovery call. We'll look at your account, figure out what's holding you back, and build a plan that actually works.</p>
+    <a href="call.html" class="btn-white">Book a Free Discovery Call</a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div><div class="footer-brand-name">Georgia Socials</div><p class="footer-brand-desc">Fast growth without burnout. Instagram mentorship, strategy and tools for creators who mean business.</p></div>
+    <div class="footer-col"><h4>Work With Me</h4><ul><li><a href="trial-reels.html">Trial Reels Guide</a></li><li><a href="blueprint.html">Viral Reels Blueprint</a></li><li><a href="audits.html">IG Audits</a></li><li><a href="mentorship.html">1:1 Mentorship</a></li></ul></div>
+    <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="call.html">Book a Free Call</a></li><li><a href="https://www.instagram.com/georgia.socials/" target="_blank">Instagram</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Georgia Socials · All rights reserved</p><p>Website by <a href="https://kolczonay.com" target="_blank">Kolczonay</a></p></div>
+</footer>
+<div class="float-wrap">
+  <a href="https://wa.me/[PROTOTYPE]" class="float-btn float-wa" target="_blank"><span>💬</span><span class="label">WhatsApp</span></a>
+  <a href="call.html" class="float-btn float-call"><span>📅</span><span class="label">Book a Call</span></a>
+</div>
+<script>
+  document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
+  document.getElementById('mobileClose').addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open'));
+  const obs=new IntersectionObserver((e)=>{e.forEach((en,i)=>{if(en.isIntersecting){setTimeout(()=>en.target.classList.add('visible'),i*90);obs.unobserve(en.target);}});},{threshold:0.1});
+  document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+</script>
+</body></html>
